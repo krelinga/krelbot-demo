@@ -10,6 +10,6 @@ This repository shows a finished setup of [krelbot](https://github.com/krelinga/
 - **`.github/CODEOWNERS`** names the files that also need the owner's review. GitHub does not ask for that on the owner's own pull requests.
 - **`CLAUDE.md`** tells agents how to get a pull request reviewed.
 
-All of this was set up with [krelbot's setup script](https://github.com/krelinga/krelbot/tree/main/setup). To set up another repository, use the script instead of copying files from here, because the rulesets are not in any file.
+All of this was set up with a script. To set up another repository, follow [the guide](https://github.com/krelinga/krelbot/blob/main/docs/setup.md) instead of copying files from here, because the rulesets are not in any file.
 
 Run the tests with `npm test`.
