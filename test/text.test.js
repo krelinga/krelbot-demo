@@ -15,5 +15,10 @@ test("countWords ignores extra whitespace", () => {
 
 test("shorten cuts long texts only", () => {
   assert.equal(shorten("short", 10), "short");
-  assert.equal(shorten("one two three", 7), "one two...");
+  assert.equal(shorten("one two three", 7), "one...");
+  assert.equal(shorten("abcdefghijk", 10), "abcdefg...");
+});
+
+test("shorten never returns more than the limit", () => {
+  for (let limit = 0; limit <= 14; limit++) assert.ok(shorten("one two three", limit).length <= limit);
 });

@@ -13,8 +13,9 @@ export function countWords(text) {
 }
 
 // Shortens a text to at most `limit` characters, and ends it with "..." if anything was
-// cut off.
+// cut off. A limit below 3 leaves room for only some of the dots.
 export function shorten(text, limit) {
   if (text.length <= limit) return text;
-  return `${text.slice(0, limit).trimEnd()}...`;
+  const dots = "...".slice(0, limit);
+  return text.slice(0, limit - dots.length).trimEnd() + dots;
 }
