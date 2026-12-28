@@ -17,3 +17,8 @@ export function countWords(text) {
 export function readingMinutes(text) {
   return Math.ceil(countWords(text) / 200);
 }
+
+export function readingLabel(text) {
+  const minutes = readingMinutes(text);
+  return minutes ? `${minutes} min read` : "Nothing to read";
+}

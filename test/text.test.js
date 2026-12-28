@@ -1,6 +1,6 @@
 import assert from "node:assert/strict";
 import { test } from "node:test";
-import { countWords, readingMinutes, slugify } from "../src/text.js";
+import { countWords, readingLabel, readingMinutes, slugify } from "../src/text.js";
 
 test("slugify keeps letters and digits, and joins them with single hyphens", () => {
   assert.equal(slugify("Hello, World!"), "hello-world");
@@ -18,4 +18,9 @@ test("readingMinutes rounds up", () => {
   assert.equal(readingMinutes("word"), 1);
   assert.equal(readingMinutes("word ".repeat(200)), 1);
   assert.equal(readingMinutes("word ".repeat(201)), 2);
+});
+
+test("readingLabel says when there is nothing to read", () => {
+  assert.equal(readingLabel("word ".repeat(300)), "2 min read");
+  assert.equal(readingLabel(" "), "Nothing to read");
 });
