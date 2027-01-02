@@ -6,7 +6,7 @@ This repository shows a finished setup of [krelbot](https://github.com/krelinga/
 
 - **[The open pull requests](https://github.com/krelinga/krelbot-demo/pulls)** are examples of reviews. Each description says what it shows. They stay open on purpose.
 - **[The rulesets](https://github.com/krelinga/krelbot-demo/rules)** stop anything from merging without krelbot's approval.
-- **`.github/workflows/krelbot.yml`** starts a review when `krelbot` is requested.
+- **`.github/workflows/krelbot.yml`** starts a review when `krelbot` is assigned.
 - **`.github/CODEOWNERS`** names the files that also need the owner's review. GitHub does not ask for that on the owner's own pull requests.
 - **`CLAUDE.md`** tells agents how to get a pull request reviewed.
 
